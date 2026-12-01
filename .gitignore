@@ -1,0 +1,23 @@
+# 模型文件（体积大，请从离线发布包获取）
+models/
+
+# 用户音频与转写结果、临时文件
+_tmp_asr_work/
+*.wav
+*.mp3
+*.mp4
+*.srt
+*.txt
+
+# 第三方参考工具与发布包
+转录/
+语音识别助手离线版.zip
+
+# 一次性脚本与缓存
+翁哥在线批量.py
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+Thumbs.db
